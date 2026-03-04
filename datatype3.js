@@ -31,3 +31,6 @@ let someNumber = 33
 let stringNumber = String(someNumber) //type coercion (number to string)
 console.log(typeof stringNumber);
 console.log(stringNumber);
+
+parseInt()  //converts a string to an integer, parsing until it encounters a non-digit character. If the first character cannot be converted to a number, it returns NaN.
+parseFloat() //converts a string to a floating-point number, parsing until it encounters a non-digit character. If the first character cannot be converted to a number, it returns NaN.

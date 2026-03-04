@@ -19,7 +19,7 @@ let isLoggedIn = false //bool
 // bigint(tradeing,stock) => Represents integers larger than Number.MAX_SAFE_INTEGER
 // string => ""
 // boolean => true/false
-// null (standalone value) =>empty value representation cannot be changed
+// null it is a object(type),standalone value) =>empty value representation cannot be changed
 //undefined => still value has not been assigned
 // symbol => to find unique and immutable values
 
